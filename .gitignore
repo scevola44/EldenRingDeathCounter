@@ -1,0 +1,31 @@
+# Elden Ring saves contain your SteamID and characters: never commit them
+*.sl2
+*.sl2.*
+*.co2
+*.co2.*
+*.bak
+
+# Tool state
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.directory
