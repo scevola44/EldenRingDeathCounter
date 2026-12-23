@@ -1,0 +1,11 @@
+{
+  "name": "Elden Ring Death Counter",
+  "author": "scevola44",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["elden-ring", "overlay"],
+    "description": "Read-only Elden Ring death counter with per-boss tracking.",
+    "image": ""
+  }
+}

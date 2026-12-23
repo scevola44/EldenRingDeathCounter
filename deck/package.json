@@ -1,0 +1,25 @@
+{
+  "name": "erdc-deck",
+  "version": "0.0.1",
+  "description": "Elden Ring death counter for Steam Deck",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "@decky/rollup": "^1.0.2",
+    "@decky/ui": "^5.0.4",
+    "@types/react": "19.1.1",
+    "@types/react-dom": "19.1.1",
+    "rollup": "^5.2.1",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@decky/api": "^1.2.0",
+    "react-icons": "^5.7.0",
+    "tslib": "^2.9.1"
+  }
+}

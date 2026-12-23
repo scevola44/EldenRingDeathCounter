@@ -1,10 +1,12 @@
 # Elden Ring Death Counter
 
 A personal death counter for Elden Ring on Linux. It will show your total deaths
-over the game in [Niri](https://github.com/niri-wm/niri) and count deaths per boss.
+over the game, in [Niri](https://github.com/niri-wm/niri) and in Steam Deck Game Mode,
+and count deaths per boss.
 
-**Status: early.** So far it can only read the save and print what it finds. The
-overlay, the boss list and per-boss counting do not exist yet.
+**Status: early.** So far it can read the save and print what it finds. There are also
+two test programs, for Niri and for Steam Deck, that check whether an overlay works
+(see [docs/overlay-tests.md](docs/overlay-tests.md)). Per-boss counting does not exist yet.
 
 ## What it touches
 
@@ -51,7 +53,7 @@ The tests build artificial saves. Never commit a real one: it contains your Stea
 
 ## Licence and credits
 
-GPL-3.0, see [LICENSE](LICENSE). The boss data comes from MIT-licensed projects
+GPL-3.0, see [LICENSE](LICENSE). Third-party data and code are
 listed in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 This is an unofficial fan project, not affiliated with FromSoftware or Bandai Namco.

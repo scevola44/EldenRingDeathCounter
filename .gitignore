@@ -29,3 +29,8 @@ venv/
 .vscode/
 *.swp
 .directory
+
+# Deck plugin build
+node_modules/
+deck/dist/
+deck/out/
